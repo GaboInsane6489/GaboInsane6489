@@ -1,27 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 126" width="1200" height="126" role="img" aria-label="Footer Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 66" width="1200" height="66" role="img" aria-label="Footer">
   <defs>
-    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#05070D"/>
-      <stop offset="50%" stop-color="#0D1426"/>
-      <stop offset="100%" stop-color="#05070D"/>
-    </linearGradient>
-    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0"/>
+    <linearGradient id="fL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05070D" stop-opacity="0"/>
       <stop offset="25%" stop-color="#00F5FF"/>
       <stop offset="50%" stop-color="#FF2BD6"/>
       <stop offset="75%" stop-color="#39FF14"/>
-      <stop offset="100%" stop-color="#39FF14" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#05070D" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0" y="0" width="1200" height="126" rx="14" fill="url(#fBg)"/>
-  <line x1="60" y1="2" x2="1140" y2="2" stroke="url(#fLine)" stroke-width="2"/>
-  <text x="600" y="48" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" letter-spacing="0.5">
+  <rect width="1200" height="66" rx="12" fill="#060913"/>
+  <line x1="80" y1="2" x2="1120" y2="2" stroke="url(#fL)" stroke-width="2"/>
+  <text x="600" y="34" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F1F5F9">
     Open to remote engineering roles, collaborations &amp; <tspan fill="#00F5FF">serious builds</tspan>.
   </text>
-  <text x="600" y="76" text-anchor="middle" font-family="'Courier New', monospace" font-size="12.5" font-weight="700" fill="#94A3B8" letter-spacing="1.6">
-    SYSTEM READY <tspan fill="#39FF14">●</tspan> CARACAS, VENEZUELA <tspan fill="#FF2BD6">●</tspan> @GABOINSANE6489 <tspan fill="#00F5FF">●</tspan> 2026
-  </text>
-  <text x="600" y="104" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#475569">
-    Built with engineered vector telemetry · 100% native GitHub SVGs
+  <text x="600" y="54" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="700" fill="#64748B" letter-spacing="1.4">
+    CARACAS, VENEZUELA <tspan fill="#39FF14">●</tspan> @GABOINSANE6489 <tspan fill="#FF2BD6">●</tspan> PROFILE OS v3.1
   </text>
 </svg>

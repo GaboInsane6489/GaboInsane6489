@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 114" width="1200" height="114" role="img" aria-label="Compact Zero-Trust Architecture Pipeline">
+  <defs>
+    <style>
+      .flow { stroke-dasharray: 6 5; animation: d 1.1s linear infinite; }
+      @keyframes d { to { stroke-dashoffset: -22; } }
+      .pkt { animation: t 2s linear infinite; }
+      @keyframes t { 0%{opacity:0;transform:translateX(0)} 20%{opacity:1} 80%{opacity:1} 100%{opacity:0;transform:translateX(28px)} }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="112" rx="14" fill="#060913" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="24" y="23" font-family="'Courier New', monospace" font-size="11" font-weight="800" fill="#94A3B8" letter-spacing="1.8">// REFERENCE ARCHITECTURE <tspan fill="#00F5FF">· 58/58 ROUTES · 0 F5</tspan></text>
+  
+  <g transform="translate(22, 36)">
+    <rect width="268" height="62" rx="10" fill="#0B1222" stroke="#00F5FF" stroke-opacity="0.78" stroke-width="1.4"/>
+    <rect x="0" y="12" width="4" height="38" rx="2" fill="#00F5FF"/>
+    <text x="16" y="19" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#00F5FF" letter-spacing="1">01 // UI</text>
+    <text x="16" y="37" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">React 19 Client</text>
+    <text x="16" y="53" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#94A3B8">FNV-1a · Map O(1) · 0 Secrets</text>
+  </g><line class="flow" x1="290" y1="67" x2="318" y2="67" stroke="#00F5FF" stroke-width="2"/><circle class="pkt" cx="290" cy="67" r="3" fill="#00F5FF"/>
+  <g transform="translate(318, 36)">
+    <rect width="268" height="62" rx="10" fill="#0B1222" stroke="#FF2BD6" stroke-opacity="0.78" stroke-width="1.4"/>
+    <rect x="0" y="12" width="4" height="38" rx="2" fill="#FF2BD6"/>
+    <text x="16" y="19" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#FF2BD6" letter-spacing="1">02 // BFF</text>
+    <text x="16" y="37" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Next.js 16 Zero-Trust</text>
+    <text x="16" y="53" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#94A3B8">HttpOnly · HMAC · RBAC · SSE</text>
+  </g><line class="flow" x1="586" y1="67" x2="614" y2="67" stroke="#FF2BD6" stroke-width="2"/><circle class="pkt" cx="586" cy="67" r="3" fill="#FF2BD6"/>
+  <g transform="translate(614, 36)">
+    <rect width="268" height="62" rx="10" fill="#0B1222" stroke="#FFB800" stroke-opacity="0.78" stroke-width="1.4"/>
+    <rect x="0" y="12" width="4" height="38" rx="2" fill="#FFB800"/>
+    <text x="16" y="19" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#FFB800" letter-spacing="1">03 // API</text>
+    <text x="16" y="37" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Hasura GraphQL</text>
+    <text x="16" y="53" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#94A3B8">15/15 Stored Procs · RS256</text>
+  </g><line class="flow" x1="882" y1="67" x2="910" y2="67" stroke="#FFB800" stroke-width="2"/><circle class="pkt" cx="882" cy="67" r="3" fill="#FFB800"/>
+  <g transform="translate(910, 36)">
+    <rect width="268" height="62" rx="10" fill="#0B1222" stroke="#39FF14" stroke-opacity="0.78" stroke-width="1.4"/>
+    <rect x="0" y="12" width="4" height="38" rx="2" fill="#39FF14"/>
+    <text x="16" y="19" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#39FF14" letter-spacing="1">04 // CORE</text>
+    <text x="16" y="37" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">PG 18 + n8n AI</text>
+    <text x="16" y="53" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#94A3B8">Gemini OCR · Event SSE 0-F5</text>
+  </g>
+</svg>

@@ -1,26 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190" role="img" aria-label="Dev-Gabo-Portafolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 122" width="388" height="122" role="img" aria-label="Dev-Gabo-Portafolio">
   <defs>
-    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0E1528"/>
-      <stop offset="100%" stop-color="#060913"/>
-    </linearGradient>
-    <radialGradient id="pglow" cx="92%" cy="10%" r="48%">
+    <radialGradient id="pg" cx="95%" cy="12%" r="55%">
       <stop offset="0%" stop-color="#39FF14" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#39FF14" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="2" y="2" width="476" height="186" rx="14" fill="url(#pbg)" stroke="#39FF14" stroke-opacity="0.65" stroke-width="1.6"/>
-  <rect x="2" y="2" width="476" height="186" rx="14" fill="url(#pglow)"/>
-  <rect x="2" y="24" width="4" height="142" rx="2" fill="#39FF14"/>
-
-  <text x="22" y="30" font-family="'Courier New', monospace" font-size="10.5" font-weight="800" fill="#39FF14" letter-spacing="1.4">OPEN SOURCE // LIVE ON VERCEL</text>
-  <text x="22" y="60" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="900" fill="#FFFFFF">Dev-Gabo-Portafolio</text>
-  <text x="22" y="86" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Flagship portfolio engineered in Next.js 16 &amp; TypeScript.</text>
-  <text x="22" y="105" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Bilingual ES/EN, day/night Lo-Fi theme, interactive AI assistant.</text>
-
-  <rect x="22" y="122" width="98" height="24" rx="6" fill="#39FF14" fill-opacity="0.1" stroke="#39FF14" stroke-opacity="0.55" stroke-width="1"/><text x="71.0" y="138" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="700" fill="#39FF14">Next.js 16</text><rect x="128.0" y="122" width="82" height="24" rx="6" fill="#39FF14" fill-opacity="0.1" stroke="#39FF14" stroke-opacity="0.55" stroke-width="1"/><text x="169.2" y="138" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="700" fill="#39FF14">React 19</text><rect x="218.4" y="122" width="56" height="24" rx="6" fill="#39FF14" fill-opacity="0.1" stroke="#39FF14" stroke-opacity="0.55" stroke-width="1"/><text x="246.4" y="138" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="700" fill="#39FF14">TS</text><rect x="282.4" y="122" width="82" height="24" rx="6" fill="#39FF14" fill-opacity="0.1" stroke="#39FF14" stroke-opacity="0.55" stroke-width="1"/><text x="323.6" y="138" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="700" fill="#39FF14">Tailwind</text>
-
-  <line x1="22" y1="158" x2="458" y2="158" stroke="#1E293B" stroke-width="1"/>
-  <text x="22" y="176" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0">VIEW REPO &amp; LIVE DEMO</text>
-  <text x="458" y="176" text-anchor="end" font-family="'Courier New', monospace" font-size="13" font-weight="800" fill="#39FF14">↗</text>
+  <rect x="1.5" y="1.5" width="385" height="119" rx="12" fill="#080E1C" stroke="#39FF14" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="385" height="119" rx="12" fill="url(#pg)"/>
+  <rect x="1.5" y="18" width="3.5" height="86" rx="1.8" fill="#39FF14"/>
+  <text x="18" y="26" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#39FF14" letter-spacing="1.2">OPEN SOURCE // LIVE</text>
+  <text x="18" y="52" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="900" fill="#FFFFFF">Dev-Gabo-Portafolio</text>
+  <text x="18" y="74" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">Bilingual ES/EN Lo-Fi UI + AI assistant.</text>
+  <line x1="18" y1="88" x2="370" y2="88" stroke="#1E293B" stroke-width="1"/>
+  <text x="18" y="106" font-family="'Courier New', monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">Next.js 16 · React 19 · TS</text>
+  <text x="370" y="106" text-anchor="end" font-family="'Courier New', monospace" font-size="12.5" font-weight="800" fill="#39FF14">↗</text>
 </svg>

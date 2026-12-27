@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="Live GitHub Analytics and Top Languages">
+  <defs>
+    <clipPath id="barClip"><rect x="0" y="0" width="528" height="14" rx="7"/></clipPath>
+    <linearGradient id="anBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#FF2BD6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#39FF14" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="130" rx="14" fill="#060913" stroke="url(#anBorder)" stroke-width="1.4"/>
+  <text x="24" y="25" font-family="'Courier New', monospace" font-size="11" font-weight="800" fill="#94A3B8" letter-spacing="1.6">// GITHUB TELEMETRY <tspan fill="#39FF14">· VERIFIED VIA API</tspan></text>
+  <text x="646" y="25" font-family="'Courier New', monospace" font-size="11" font-weight="800" fill="#94A3B8" letter-spacing="1.6">// TOP LANGUAGES <tspan fill="#00F5FF">· BY CODE VOLUME</tspan></text>
+
+  <g transform="translate(24, 42)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="128" height="72" rx="10" fill="#0B1222" stroke="#00F5FF" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="64" y="37" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="900" fill="#FFFFFF">960</text>
+        <text x="64" y="56" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#00F5FF" letter-spacing="0.8">CONTRIBUTIONS</text>
+      </g>
+      <g transform="translate(140, 0)">
+        <rect width="128" height="72" rx="10" fill="#0B1222" stroke="#FF2BD6" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="64" y="37" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="900" fill="#FFFFFF">31</text>
+        <text x="64" y="56" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#FF2BD6" letter-spacing="0.8">PUBLIC REPOS</text>
+      </g>
+      <g transform="translate(280, 0)">
+        <rect width="128" height="72" rx="10" fill="#0B1222" stroke="#39FF14" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="64" y="37" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="900" fill="#FFFFFF">206</text>
+        <text x="64" y="56" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#39FF14" letter-spacing="0.8">FOLLOWERS</text>
+      </g>
+      <g transform="translate(420, 0)">
+        <rect width="128" height="72" rx="10" fill="#0B1222" stroke="#FFB800" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="64" y="37" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="900" fill="#FFFFFF">12</text>
+        <text x="64" y="56" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#FFB800" letter-spacing="0.8">TOTAL STARS</text>
+      </g>
+  </g>
+
+  <line x1="612" y1="36" x2="612" y2="114" stroke="#1E293B" stroke-width="1"/>
+
+  <g transform="translate(646, 46)">
+    <g clip-path="url(#barClip)">
+      <rect x="0.0" y="0" width="255.0" height="14" fill="#00F5FF"/><rect x="255.0" y="0" width="166.3" height="14" fill="#FFB800"/><rect x="421.3" y="0" width="37.0" height="14" fill="#FF2BD6"/><rect x="458.3" y="0" width="25.9" height="14" fill="#39FF14"/><rect x="484.2" y="0" width="13.7" height="14" fill="#38BDF8"/><rect x="497.9" y="0" width="30.1" height="14" fill="#94A3B8"/>
+    </g>
+    <circle cx="6" cy="36" r="4.5" fill="#00F5FF"/><text x="16" y="40" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">TypeScript <tspan fill="#94A3B8" font-weight="500">48.3%</tspan></text><circle cx="184" cy="36" r="4.5" fill="#FFB800"/><text x="194" y="40" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">JavaScript <tspan fill="#94A3B8" font-weight="500">31.5%</tspan></text><circle cx="362" cy="36" r="4.5" fill="#FF2BD6"/><text x="372" y="40" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Astro <tspan fill="#94A3B8" font-weight="500">7.0%</tspan></text><circle cx="6" cy="60" r="4.5" fill="#39FF14"/><text x="16" y="64" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">PLpgSQL <tspan fill="#94A3B8" font-weight="500">4.9%</tspan></text><circle cx="184" cy="60" r="4.5" fill="#38BDF8"/><text x="194" y="64" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Dart <tspan fill="#94A3B8" font-weight="500">2.6%</tspan></text><circle cx="362" cy="60" r="4.5" fill="#94A3B8"/><text x="372" y="64" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">CSS &amp; Other <tspan fill="#94A3B8" font-weight="500">5.7%</tspan></text>
+  </g>
+</svg>
