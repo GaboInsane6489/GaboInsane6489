@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190" role="img" aria-label="Nexus">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1528"/>
+      <stop offset="100%" stop-color="#060913"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="92%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#FFB800" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFB800" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="476" height="186" rx="14" fill="url(#pbg)" stroke="#FFB800" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="2" y="2" width="476" height="186" rx="14" fill="url(#pglow)"/>
+  <rect x="2" y="24" width="4" height="142" rx="2" fill="#FFB800"/>
+
+  <text x="22" y="30" font-family="'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FFB800" letter-spacing="1.4">OPEN SOURCE // LIVE ON VERCEL</text>
+  <text x="22" y="60" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="900" fill="#FFFFFF">Nexus</text>
+  <text x="22" y="86" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Modern TypeScript full-stack web experience deployed on Vercel.</text>
+  <text x="22" y="105" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Clean modular architecture crafted for speed and clarity.</text>
+
+  <rect x="22" y="122" width="98" height="24" rx="6" fill="#FFB800" fill-opacity="0.1" stroke="#FFB800" stroke-opacity="0.55" stroke-width="1"/><text x="71.0" y="138" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="700" fill="#FFB800">TypeScript</text><rect x="128.0" y="122" width="59" height="24" rx="6" fill="#FFB800" fill-opacity="0.1" stroke="#FFB800" stroke-opacity="0.55" stroke-width="1"/><text x="157.5" y="138" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="700" fill="#FFB800">React</text><rect x="195.0" y="122" width="67" height="24" rx="6" fill="#FFB800" fill-opacity="0.1" stroke="#FFB800" stroke-opacity="0.55" stroke-width="1"/><text x="228.4" y="138" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="700" fill="#FFB800">Vercel</text>
+
+  <line x1="22" y1="158" x2="458" y2="158" stroke="#1E293B" stroke-width="1"/>
+  <text x="22" y="176" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0">VIEW REPO &amp; LIVE DEMO</text>
+  <text x="458" y="176" text-anchor="end" font-family="'Courier New', monospace" font-size="13" font-weight="800" fill="#FFB800">↗</text>
+</svg>

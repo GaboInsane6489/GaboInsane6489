@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" width="480" height="282" role="img" aria-label="Current Telemetry Panel">
+  <defs>
+    <style>
+      .pulse { animation: p 2.2s ease-in-out infinite; }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+  
+  <g transform="translate(8, 10)">
+    <rect width="464" height="58" rx="10" fill="#0A101E" stroke="#00F5FF" stroke-opacity="0.65" stroke-width="1.3"/>
+    <rect x="0" y="12" width="4" height="34" rx="2" fill="#00F5FF"/>
+    <circle class="pulse" cx="26" cy="29" r="5" fill="#00F5FF"/>
+    <text x="44" y="23" font-family="'Courier New', monospace" font-size="10.5" font-weight="800" fill="#00F5FF" letter-spacing="1.6">CURRENT ROLE</text>
+    <text x="44" y="43" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Lead Frontend &amp; BFF @ Obeltech C.A.</text>
+  </g>
+  <g transform="translate(8, 78)">
+    <rect width="464" height="58" rx="10" fill="#0A101E" stroke="#FF2BD6" stroke-opacity="0.65" stroke-width="1.3"/>
+    <rect x="0" y="12" width="4" height="34" rx="2" fill="#FF2BD6"/>
+    <circle class="pulse" cx="26" cy="29" r="5" fill="#FF2BD6"/>
+    <text x="44" y="23" font-family="'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FF2BD6" letter-spacing="1.6">FOCUS</text>
+    <text x="44" y="43" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Zero-Trust BFF, Hasura &amp; AI Agents</text>
+  </g>
+  <g transform="translate(8, 146)">
+    <rect width="464" height="58" rx="10" fill="#0A101E" stroke="#FFB800" stroke-opacity="0.65" stroke-width="1.3"/>
+    <rect x="0" y="12" width="4" height="34" rx="2" fill="#FFB800"/>
+    <circle class="pulse" cx="26" cy="29" r="5" fill="#FFB800"/>
+    <text x="44" y="23" font-family="'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FFB800" letter-spacing="1.6">EDUCATION</text>
+    <text x="44" y="43" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Computer Eng. @ IUJO (2026–2028)</text>
+  </g>
+  <g transform="translate(8, 214)">
+    <rect width="464" height="58" rx="10" fill="#0A101E" stroke="#39FF14" stroke-opacity="0.65" stroke-width="1.3"/>
+    <rect x="0" y="12" width="4" height="34" rx="2" fill="#39FF14"/>
+    <circle class="pulse" cx="26" cy="29" r="5" fill="#39FF14"/>
+    <text x="44" y="23" font-family="'Courier New', monospace" font-size="10.5" font-weight="800" fill="#39FF14" letter-spacing="1.6">CERTIFIED</text>
+    <text x="44" y="43" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">EDTecnica Full Stack · 240h · 19/20</text>
+  </g>
+</svg>
