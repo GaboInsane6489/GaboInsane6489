@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="240" height="48" role="img" aria-label="DISCORD">
+  <rect x="1.5" y="1.5" width="237" height="45" rx="10" fill="#0A101E" stroke="#818CF8" stroke-opacity="0.8" stroke-width="1.5"/>
+  <rect x="10" y="10" width="28" height="28" rx="7" fill="#818CF8" fill-opacity="0.14"/>
+  <g transform="translate(14, 14)" stroke="#818CF8" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 6.5c1.5-.8 3-1.2 6-1.2s4.5.4 6 1.2l1.2 6.2c-1.2 1.6-3.2 2.7-5.2 3l-1-1.5c-.6.1-1.4.1-2 0l-1 1.5c-2-.3-4-1.4-5.2-3z"/><circle cx="7.5" cy="10.5" r="1" fill="#818CF8"/><circle cx="12.5" cy="10.5" r="1" fill="#818CF8"/>
+  </g>
+  <text x="50" y="23" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF" letter-spacing="0.8">DISCORD</text>
+  <text x="50" y="37" font-family="'Courier New', monospace" font-size="9.5" font-weight="600" fill="#818CF8">gabo6489</text>
+  <text x="224" y="29" text-anchor="end" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#818CF8">→</text>
+</svg>
