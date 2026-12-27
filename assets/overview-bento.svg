@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 218" width="1200" height="218" role="img" aria-label="Engineer Overview, Production Impact KPIs and TypeScript Terminal">
+  <defs>
+    <linearGradient id="ovBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#FF2BD6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#39FF14" stop-opacity="0.55"/>
+    </linearGradient>
+    <style>
+      .cur { animation: k 1s steps(2, start) infinite; }
+      @keyframes k { 0%,100%{opacity:1} 50%{opacity:0} }
+    </style>
+  </defs>
+
+  <!-- Left bento card: Bio + KPIs (NO HTML table border!) -->
+  <g transform="translate(0, 0)">
+    <rect x="1" y="1" width="702" height="216" rx="14" fill="#070B16" stroke="#1E293B" stroke-width="1.4"/>
+    <text x="26" y="34" font-family="'Courier New', monospace" font-size="11.5" font-weight="800" fill="#00F5FF" letter-spacing="1.6">// ABOUT &amp; VERIFIED PRODUCTION IMPACT</text>
+    <text x="26" y="64" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#E2E8F0">
+      Architecting <tspan fill="#00F5FF" font-weight="800">Zero-Trust BFF</tspan> &amp; <tspan fill="#FF2BD6" font-weight="800">AI-driven</tspan> banking systems at <tspan fill="#FFFFFF" font-weight="800">Obeltech C.A.</tspan>
+    </text>
+    <text x="26" y="88" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">
+      Focused on clean modular code, strict TypeScript, Hasura GraphQL &amp; resilient 0-F5 SSE streaming.
+    </text>
+    <text x="26" y="110" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">
+      Previously shipped real-time economy systems (+20k DAU) for an international team in Switzerland.
+    </text>
+
+    <!-- 4 compact KPIs embedded directly inside -->
+    <g transform="translate(26, 128)">
+      
+      <g transform="translate(0, 0)">
+        <rect width="155" height="74" rx="10" fill="#0A1120" stroke="#00F5FF" stroke-opacity="0.68" stroke-width="1.3"/>
+        <rect x="14" y="0" width="44" height="2.6" rx="1.3" fill="#00F5FF"/>
+        <text x="14" y="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="900" fill="#FFFFFF">42+</text>
+        <text x="14" y="51" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#00F5FF" letter-spacing="0.8">TICKETS</text>
+        <text x="14" y="65" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#94A3B8">PINAX · Obeltech</text>
+      </g>
+      <g transform="translate(165, 0)">
+        <rect width="155" height="74" rx="10" fill="#0A1120" stroke="#FF2BD6" stroke-opacity="0.68" stroke-width="1.3"/>
+        <rect x="14" y="0" width="44" height="2.6" rx="1.3" fill="#FF2BD6"/>
+        <text x="14" y="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="900" fill="#FFFFFF">15/15</text>
+        <text x="14" y="51" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#FF2BD6" letter-spacing="0.8">HASURA SPs</text>
+        <text x="14" y="65" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#94A3B8">Zero-Trust BFF</text>
+      </g>
+      <g transform="translate(330, 0)">
+        <rect width="155" height="74" rx="10" fill="#0A1120" stroke="#39FF14" stroke-opacity="0.68" stroke-width="1.3"/>
+        <rect x="14" y="0" width="44" height="2.6" rx="1.3" fill="#39FF14"/>
+        <text x="14" y="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="900" fill="#FFFFFF">+20K</text>
+        <text x="14" y="51" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#39FF14" letter-spacing="0.8">DAILY USERS</text>
+        <text x="14" y="65" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#94A3B8">HPH · Atomic SQL</text>
+      </g>
+      <g transform="translate(495, 0)">
+        <rect width="155" height="74" rx="10" fill="#0A1120" stroke="#FFB800" stroke-opacity="0.68" stroke-width="1.3"/>
+        <rect x="14" y="0" width="44" height="2.6" rx="1.3" fill="#FFB800"/>
+        <text x="14" y="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="900" fill="#FFFFFF">-61%</text>
+        <text x="14" y="51" font-family="'Courier New', monospace" font-size="9.5" font-weight="800" fill="#FFB800" letter-spacing="0.8">REFACTOR</text>
+        <text x="14" y="65" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#94A3B8">1,784 → 692L</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right bento card: Live TS Terminal -->
+  <g transform="translate(720, 0)">
+    <rect x="1" y="1" width="478" height="216" rx="14" fill="#070A13" stroke="url(#ovBorder)" stroke-width="1.8"/>
+    <path d="M1 15 Q1 1 15 1 L465 1 Q479 1 479 15 L479 34 L1 34 Z" fill="#10182C"/>
+    <circle cx="20" cy="18" r="4.8" fill="#FF2BD6"/>
+    <circle cx="36" cy="18" r="4.8" fill="#FFB800"/>
+    <circle cx="52" cy="18" r="4.8" fill="#39FF14"/>
+    <text x="240" y="22" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#94A3B8">gabo@obeltech:~/profile.ts</text>
+
+    <g font-family="'Courier New', monospace" font-size="12" font-weight="600">
+      <text x="20" y="60"><tspan fill="#FF2BD6">const</tspan> <tspan fill="#00F5FF">engineer</tspan> <tspan fill="#E2E8F0">=</tspan> <tspan fill="#FFB800">{</tspan></text>
+      <text x="34" y="83"><tspan fill="#94A3B8">role:</tspan>     <tspan fill="#39FF14">'Lead Frontend &amp; BFF'</tspan>,</text>
+      <text x="34" y="106"><tspan fill="#94A3B8">stack:</tspan>    <tspan fill="#FFB800">['Next 16', 'TS', 'Hasura']</tspan>,</text>
+      <text x="34" y="129"><tspan fill="#94A3B8">ai_ops:</tspan>   <tspan fill="#FFB800">['n8n', 'Gemini OCR', 'SSE']</tspan>,</text>
+      <text x="34" y="152"><tspan fill="#94A3B8">security:</tspan> <tspan fill="#FF2BD6">'HMAC · HttpOnly · RBAC'</tspan>,</text>
+      <text x="34" y="175"><tspan fill="#94A3B8">lang:</tspan>     <tspan fill="#00F5FF">['ES (Native)', 'EN (Pro)']</tspan></text>
+      <text x="20" y="198"><tspan fill="#FFB800">}</tspan><tspan fill="#CBD5E1">;</tspan> <tspan fill="#00F5FF">&gt; ready_</tspan><rect class="cur" x="108" y="186" width="8" height="13" fill="#00F5FF"/></text>
+    </g>
+  </g>
+</svg>
